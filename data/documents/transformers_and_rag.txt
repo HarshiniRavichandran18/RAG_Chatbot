@@ -1,0 +1,16 @@
+Transformers, Embeddings, and Retrieval-Augmented Generation (RAG)
+
+Transformer Architecture
+
+The Transformer architecture, introduced in 2017, replaced sequential recurrent layers with self-attention mechanisms. Self-attention allows a model to weigh the importance of every token in an input sequence relative to every other token in parallel. This parallelization enables efficient training on large text corpora and powers modern Large Language Models (LLMs).
+
+Dense Embeddings and Semantic Similarity
+
+An embedding model maps text (such as words, sentences, or paragraphs) into fixed-length numerical vectors in a continuous vector space. Unlike exact keyword matching, dense embeddings capture semantic meaning: sentences with similar concepts sit close together in vector space even if they use different wording. Cosine similarity is frequently used to measure the angle—and therefore semantic closeness—between two embedding vectors.
+
+Why Retrieval-Augmented Generation (RAG)?
+
+Standard LLMs store knowledge implicitly in their weights during pretraining, which makes their knowledge static and prone to hallucinations when asked about private, domain-specific, or recent information. Retrieval-Augmented Generation (RAG) solves this by separating knowledge storage from reasoning:
+1. Ingestion: Domain documents are split into manageable chunks, converted into embeddings, and stored in a vector database.
+2. Retrieval: When a user asks a question, the query is embedded with the same model and matched against the vector database to fetch the Top-K most relevant chunks.
+3. Generation: The retrieved chunks are injected into the LLM prompt as grounding context, instructing the model to answer using only the provided evidence and cite its sources.

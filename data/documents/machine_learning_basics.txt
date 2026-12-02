@@ -1,0 +1,21 @@
+Machine Learning Fundamentals
+
+Machine Learning (ML) is a subfield of artificial intelligence that enables software systems to learn patterns from data rather than relying solely on explicitly programmed rules. Instead of hardcoding every decision boundary, an ML algorithm adjusts internal parameters using training examples to make predictions or decisions on unseen data.
+
+Main Learning Paradigms
+
+1. Supervised Learning: The model trains on labeled datasets where each input has a known target output. Common tasks include classification (for example, spam detection or image labeling) and regression (for example, predicting house prices). Popular algorithms include linear regression, logistic regression, decision trees, random forests, and support vector machines.
+
+2. Unsupervised Learning: The model explores unlabeled data to discover hidden structures or groupings. Key tasks include clustering (such as K-Means) and dimensionality reduction (such as Principal Component Analysis, or PCA).
+
+3. Reinforcement Learning: An agent learns to make sequential decisions by interacting with an environment and receiving scalar rewards or penalties. It balances exploration of new actions with exploitation of known rewarding actions.
+
+Generalization, Overfitting, and Underfitting
+
+A core goal in machine learning is generalization: performing well on new, unseen test data rather than merely memorizing the training set.
+- Overfitting occurs when a model captures noise or spurious patterns in the training data, leading to high training accuracy but poor validation or test accuracy. Common remedies include regularization (L1/L2), dropout, cross-validation, early stopping, and collecting more training data.
+- Underfitting occurs when a model is too simple to capture the underlying trend in the data, resulting in poor performance on both training and test sets.
+
+Evaluation Metrics
+
+For classification problems, accuracy alone can be misleading on imbalanced datasets. Engineers commonly inspect precision (how many predicted positives are actually positive), recall (how many actual positives were found), and the F1-score (the harmonic mean of precision and recall). For regression, Root Mean Squared Error (RMSE) and Mean Absolute Error (MAE) measure prediction error magnitude.
